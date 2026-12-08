@@ -3579,6 +3579,71 @@
     "Inversor 1": 23.66,
     "Inversor 2": 22.866
    }
+  },
+  "2026-12-07": {
+   "fecha": "2026-12-07",
+   "red": 55.236,
+   "exportado": 62.108,
+   "total": 64.151,
+   "saldo": 71.028,
+   "parcial": false,
+   "capturado": "2026-12-08T14:48:55-05:00",
+   "solar": {
+    "v1": 88.8,
+    "v2": 39.3
+   },
+   "circuitos": {
+    "AA Closet": 20.379,
+    "AA Closet Ppal": 18.969,
+    "AA Hab. Omi": 8.572,
+    "AA Hab. Dany": 7.02,
+    "AA Hab. Ppal": 3.986,
+    "no se sabe 2x30": 3.334,
+    "Secadora": 1.711,
+    "AA Sala": 0.078,
+    "Hidroneumático": 0.043,
+    "AA Hab. Marita": 0.042,
+    "Horno": 0.017,
+    "AA Cuarto de servicio": 0.0,
+    "Congelador": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 7.45,
+    "Refrigerador 2 cocina": 2.79,
+    "Alumbrado sala": 2.583,
+    "Alumbrado y contactos Cuarto Dani": 2.436,
+    "Contactos (pastilla 8)": 2.146,
+    "Refrigerador 1 Cocina": 1.796,
+    "Contactos site 2": 1.48,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.36,
+    "Contactos (pastilla 10)": 1.021,
+    "Contacto cuarto Omi": 0.897,
+    "Parrilla, Campana, Barra Cocina": 0.761,
+    "Contactos sala": 0.588,
+    "Contactos TV Sala": 0.447,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.275,
+    "Alumbrado Cuarto Omi": 0.203,
+    "Baño Marita": 0.123,
+    "Contactos Lavandería cable 1": 0.093,
+    "Cafetera cocina": 0.082,
+    "Contacto vestidor principal": 0.08,
+    "Contactos lavandería cable 2": 0.076,
+    "Contacto exterior terraza 2": 0.062,
+    "Contacto Clóset Omi cable 2": 0.057,
+    "Contacto coffe station comedor": 0.035,
+    "Microondas cocina": 0.028,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.017,
+    "Contacto Clóset Omi cable 1": 0.016,
+    "Hornos cocina": 0.008,
+    "Área de luces tocador vestidor y cuarto principal": 0.002,
+    "Contacto exterior terraza 1": 0.0,
+    "Lavavajillas": 0.0
+   },
+   "inversores_emporia": {
+    "Inversor 1": 20.38,
+    "Inversor 2": 19.703
+   }
   }
  },
  "analisis": {
@@ -4309,6 +4374,18 @@
     "Circuitos mayores del día: AA Closet Ppal (18.9), AA Closet (16.0), Contacto vestidor principal (9.9), AA Hab. Omi (9.0) y AA Hab. Dany (7.1).",
     "Últimos 7 días completos (30 de noviembre al 6 de diciembre): 163 kWh/día de consumo, 124 kWh/día de paneles (76 % del consumo) y 39 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 2,360 kWh."
    ]
+  },
+  "2026-12-07": {
+   "fecha": "2026-12-07",
+   "resumen": "Los paneles produjeron 128.1 kWh, más de los 121.2 kWh que consumió la casa (106 %). Se tomaron 55.2 kWh de la red y se enviaron 62.1 kWh de excedentes, así que el día cerró con 6.9 kWh a favor con CFE. El consumo fue 15 % menor que el promedio desde que se miden los dos tableros (143.2 kWh del 16 de octubre al 6 de diciembre).",
+   "puntos": [
+    "Paneles: 88.8 kWh el S. Fotovoltaico 1 y 39.3 kWh el S. Fotovoltaico 2. 66.0 kWh se usaron directo en la casa.",
+    "Con los dos tableros, el consumo de la casa se repartió así: aires 59.0 kWh (49 %), alumbrado 14.3 (12 %), contactos 6.9 (5 %), refrigeración 4.6 (4 %), horno y cocina 0.9 (1 %) y lavandería, hidroneumático y «no se sabe 2x30» 5.3 (4 %). Quedan 30.2 kWh (25 %) sin medir.",
+    "Los aires sumaron 59.0 kWh: AA Closet (20.4), AA Closet Ppal (19.0), AA Hab. Omi (8.6), AA Hab. Dany (7.0) y AA Hab. Ppal (4.0). AA Sala siguió apagado.",
+    "El Contacto vestidor principal bajó a 0.1 kWh, después de marcar entre 6.5 y 11.6 kWh diarios desde el 30 de noviembre; por eso los contactos bajaron a 6.9 kWh.",
+    "Circuitos mayores del día: AA Closet (20.4), AA Closet Ppal (19.0), AA Hab. Omi (8.6), Alumbrado Control On/Off (7.5) y AA Hab. Dany (7.0).",
+    "Últimos 7 días completos (1 al 7 de diciembre): 155 kWh/día de consumo, 127 kWh/día de paneles (82 % del consumo) y 27 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 1,640 kWh."
+   ]
   }
  },
  "recibos": {
@@ -4922,10 +4999,10 @@
   },
   "2026-12": {
    "mes": "2026-12",
-   "v1": 527.7,
-   "v2": 234.7,
-   "total": 762.4,
-   "hasta": "2026-12-06",
+   "v1": 616.5,
+   "v2": 274.0,
+   "total": 890.5,
+   "hasta": "2026-12-07",
    "parcial": true
   }
  },
