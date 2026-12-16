@@ -4102,6 +4102,71 @@
     "Inversor 1": 17.64,
     "Inversor 2": 17.005
    }
+  },
+  "2026-12-15": {
+   "fecha": "2026-12-15",
+   "red": 85.248,
+   "exportado": 26.974,
+   "total": 60.093,
+   "saldo": 1.85,
+   "parcial": false,
+   "capturado": "2026-12-16T08:32:58-05:00",
+   "solar": {
+    "v1": 45.8,
+    "v2": 19.6
+   },
+   "circuitos": {
+    "AA Closet Ppal": 17.916,
+    "AA Closet": 16.601,
+    "AA Hab. Omi": 8.727,
+    "Horno": 4.694,
+    "AA Hab. Dany": 3.626,
+    "no se sabe 2x30": 3.288,
+    "Secadora": 3.219,
+    "AA Hab. Marita": 1.117,
+    "AA Hab. Ppal": 0.488,
+    "Hidroneumático": 0.387,
+    "AA Sala": 0.028,
+    "AA Cuarto de servicio": 0.0,
+    "Congelador": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 13.599,
+    "Contacto vestidor principal": 10.486,
+    "Alumbrado sala": 8.058,
+    "Alumbrado Cuarto Omi": 5.23,
+    "Contactos TV Sala": 4.316,
+    "Refrigerador 2 cocina": 3.004,
+    "Alumbrado y contactos Cuarto Dani": 2.811,
+    "Refrigerador 1 Cocina": 2.529,
+    "Contactos (pastilla 8)": 2.25,
+    "Contactos (pastilla 10)": 2.147,
+    "Contactos site 2": 1.573,
+    "Contacto cuarto Omi": 0.851,
+    "Área de luces tocador vestidor y cuarto principal": 0.821,
+    "Parrilla, Campana, Barra Cocina": 0.738,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 0.706,
+    "Contactos sala": 0.528,
+    "Contactos Lavandería cable 1": 0.47,
+    "Contacto coffe station comedor": 0.466,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.29,
+    "Cafetera cocina": 0.231,
+    "Contacto exterior terraza 1": 0.224,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.183,
+    "Contactos lavandería cable 2": 0.179,
+    "Baño Marita": 0.161,
+    "Contacto Clóset Omi cable 2": 0.03,
+    "Microondas cocina": 0.026,
+    "Contacto Clóset Omi cable 1": 0.01,
+    "Lavavajillas": 0.004,
+    "Hornos cocina": 0.003,
+    "Contacto exterior terraza 2": 0.001
+   },
+   "inversores_emporia": {
+    "Inversor 1": 10.297,
+    "Inversor 2": 9.892
+   }
   }
  },
  "analisis": {
@@ -4927,6 +4992,18 @@
     "Circuitos mayores del día: AA Closet (48.6), AA Closet Ppal (18.7), Contacto vestidor principal (13.3), AA Hab. Omi (11.7) y Alumbrado Control On/Off (9.4).",
     "Últimos 7 días completos (8 al 14 de diciembre): 157 kWh/día de consumo, 123 kWh/día de paneles (78 % del consumo) y 34 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 2,050 kWh. La semana sube porque del 11 al 14 hubo menos sol (101 a 118 kWh diarios de paneles) y más aire acondicionado."
    ]
+  },
+  "2026-12-15": {
+   "fecha": "2026-12-15",
+   "resumen": "Día nublado: los paneles produjeron 65.4 kWh y cubrieron el 53 % de los 123.7 kWh que consumió la casa. Se tomaron 85.2 kWh de la red y se enviaron 27.0 kWh de excedentes, así que lo comprado a CFE aplicando excedentes fue de 58.3 kWh. El consumo fue 14 % menor que el promedio desde que se miden los dos tableros (144.4 kWh del 16 de octubre al 14 de diciembre).",
+   "puntos": [
+    "Paneles: 45.8 kWh el S. Fotovoltaico 1 y 19.6 kWh el S. Fotovoltaico 2, la producción más baja desde el 1 de diciembre (61.0). 38.4 kWh se usaron directo en la casa.",
+    "Con los dos tableros, el consumo de la casa se repartió así: aires 48.5 kWh (39 %), alumbrado 31.7 (26 %), contactos 22.6 (18 %), horno y cocina 6.2 (5 %), refrigeración 5.5 (5 %) y lavandería, hidroneumático y «no se sabe 2x30» 7.5 (6 %). Quedan 1.7 kWh (1 %) sin medir.",
+    "Los aires bajaron a 48.5 kWh, lo más bajo desde el 15 de noviembre: AA Closet Ppal (17.9), AA Closet (16.6), AA Hab. Omi (8.7) y AA Hab. Dany (3.6). AA Closet volvió a su nivel de principios de mes, después de marcar entre 23 y 51 kWh del 9 al 14 de diciembre. AA Sala estuvo apagado.",
+    "El alumbrado sumó 31.7 kWh, lo más alto desde que se miden los dos tableros: Alumbrado Control On/Off marcó 13.6 kWh, lo más alto que ha registrado, y Alumbrado Cuarto Omi 5.2, también su máximo.",
+    "Circuitos mayores del día: AA Closet Ppal (17.9), AA Closet (16.6), Alumbrado Control On/Off (13.6), Contacto vestidor principal (10.5) y AA Hab. Omi (8.7).",
+    "Últimos 7 días completos (9 al 15 de diciembre): 155 kWh/día de consumo, 111 kWh/día de paneles (71 % del consumo) y 45 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 2,670 kWh."
+   ]
   }
  },
  "recibos": {
@@ -5540,10 +5617,10 @@
   },
   "2026-12": {
    "mes": "2026-12",
-   "v1": 1213.8,
-   "v2": 537.7,
-   "total": 1751.5,
-   "hasta": "2026-12-14",
+   "v1": 1259.6,
+   "v2": 557.3,
+   "total": 1816.9,
+   "hasta": "2026-12-15",
    "parcial": true
   }
  },
