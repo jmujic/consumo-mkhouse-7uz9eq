@@ -4167,6 +4167,332 @@
     "Inversor 1": 10.297,
     "Inversor 2": 9.892
    }
+  },
+  "2026-12-16": {
+   "fecha": "2026-12-16",
+   "red": 52.796,
+   "exportado": 20.117,
+   "total": 47.517,
+   "saldo": 14.854,
+   "parcial": false,
+   "capturado": "2026-12-21T13:47:26-05:00",
+   "solar": {
+    "v1": 39.8,
+    "v2": 16.7
+   },
+   "circuitos": {
+    "AA Closet Ppal": 15.855,
+    "AA Closet": 10.333,
+    "AA Hab. Omi": 5.847,
+    "AA Hab. Marita": 4.62,
+    "no se sabe 2x30": 3.303,
+    "Secadora": 2.394,
+    "Horno": 1.883,
+    "Refrigerador lavandería": 1.397,
+    "AA Hab. Dany": 1.28,
+    "Hidroneumático": 0.601,
+    "AA Sala": 0.006,
+    "AA Cuarto de servicio": 0.0,
+    "AA Hab. Ppal": 0.0,
+    "Congelador": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Contacto vestidor principal": 10.946,
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 9.889,
+    "Alumbrado sala": 5.008,
+    "Refrigerador 2 cocina": 2.969,
+    "Refrigerador 1 Cocina": 2.615,
+    "Contactos (pastilla 8)": 2.492,
+    "Alumbrado y contactos Cuarto Dani": 2.328,
+    "Contactos (pastilla 10)": 2.175,
+    "Contactos TV Sala": 2.175,
+    "Contactos site 2": 1.711,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.491,
+    "Contacto exterior terraza 1": 1.063,
+    "Parrilla, Campana, Barra Cocina": 0.88,
+    "Contacto cuarto Omi": 0.845,
+    "Alumbrado Cuarto Omi": 0.837,
+    "Baño Marita": 0.774,
+    "Contacto coffe station comedor": 0.634,
+    "Contactos sala": 0.398,
+    "Área de luces tocador vestidor y cuarto principal": 0.396,
+    "Contactos Lavandería cable 1": 0.391,
+    "Contacto exterior terraza 2": 0.331,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.308,
+    "Cafetera cocina": 0.226,
+    "Contactos lavandería cable 2": 0.099,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.043,
+    "Contacto Clóset Omi cable 2": 0.03,
+    "Microondas cocina": 0.01,
+    "Contacto Clóset Omi cable 1": 0.008,
+    "Hornos cocina": 0.003,
+    "Lavavajillas": 0.0
+   },
+   "inversores_emporia": {
+    "Inversor 1": 8.733,
+    "Inversor 2": 8.405
+   }
+  },
+  "2026-12-17": {
+   "fecha": "2026-12-17",
+   "red": 42.76,
+   "exportado": 24.92,
+   "total": 52.417,
+   "saldo": 34.585,
+   "parcial": false,
+   "capturado": "2026-12-21T13:47:26-05:00",
+   "solar": {
+    "v1": 49.0,
+    "v2": 20.5
+   },
+   "circuitos": {
+    "AA Closet Ppal": 17.303,
+    "AA Closet": 15.878,
+    "AA Hab. Omi": 5.238,
+    "AA Hab. Dany": 4.032,
+    "no se sabe 2x30": 3.318,
+    "AA Hab. Marita": 3.112,
+    "Secadora": 2.807,
+    "Hidroneumático": 0.654,
+    "AA Hab. Ppal": 0.055,
+    "AA Sala": 0.016,
+    "Horno": 0.004,
+    "Congelador": 0.0,
+    "AA Cuarto de servicio": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Contacto vestidor principal": 11.707,
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 8.53,
+    "Alumbrado sala": 5.598,
+    "Contactos (pastilla 8)": 3.385,
+    "Alumbrado y contactos Cuarto Dani": 3.054,
+    "Contactos (pastilla 10)": 2.995,
+    "Refrigerador 1 Cocina": 2.974,
+    "Refrigerador 2 cocina": 2.755,
+    "Contactos TV Sala": 2.07,
+    "Contactos site 2": 1.776,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.259,
+    "Alumbrado Cuarto Omi": 0.857,
+    "Contacto cuarto Omi": 0.807,
+    "Baño Marita": 0.772,
+    "Parrilla, Campana, Barra Cocina": 0.703,
+    "Área de luces tocador vestidor y cuarto principal": 0.594,
+    "Contacto exterior terraza 2": 0.548,
+    "Cafetera cocina": 0.512,
+    "Contactos sala": 0.322,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.302,
+    "Contacto coffe station comedor": 0.288,
+    "Contacto exterior terraza 1": 0.126,
+    "Contactos lavandería cable 2": 0.099,
+    "Contactos Lavandería cable 1": 0.081,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.043,
+    "Contacto Clóset Omi cable 2": 0.031,
+    "Microondas cocina": 0.012,
+    "Contacto Clóset Omi cable 1": 0.006,
+    "Hornos cocina": 0.003,
+    "Lavavajillas": 0.003
+   },
+   "inversores_emporia": {
+    "Inversor 1": 10.768,
+    "Inversor 2": 10.367
+   }
+  },
+  "2026-12-18": {
+   "fecha": "2026-12-18",
+   "red": 26.407,
+   "exportado": 26.015,
+   "total": 41.614,
+   "saldo": 41.231,
+   "parcial": false,
+   "capturado": "2026-12-21T13:47:26-05:00",
+   "solar": {
+    "v1": 43.9,
+    "v2": 18.5
+   },
+   "circuitos": {
+    "AA Closet Ppal": 17.516,
+    "AA Closet": 6.463,
+    "AA Hab. Omi": 4.909,
+    "AA Hab. Dany": 3.913,
+    "no se sabe 2x30": 3.322,
+    "Secadora": 2.749,
+    "AA Hab. Marita": 2.392,
+    "Hidroneumático": 0.34,
+    "AA Sala": 0.008,
+    "Horno": 0.002,
+    "Congelador": 0.0,
+    "AA Hab. Ppal": 0.0,
+    "AA Cuarto de servicio": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Contacto vestidor principal": 9.795,
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 9.266,
+    "Alumbrado sala": 4.652,
+    "Alumbrado y contactos Cuarto Dani": 2.836,
+    "Refrigerador 2 cocina": 2.827,
+    "Contactos (pastilla 8)": 2.715,
+    "Contactos TV Sala": 2.287,
+    "Refrigerador 1 Cocina": 2.196,
+    "Contactos (pastilla 10)": 2.034,
+    "Contactos site 2": 1.563,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.401,
+    "Contacto cuarto Omi": 0.806,
+    "Baño Marita": 0.759,
+    "Parrilla, Campana, Barra Cocina": 0.677,
+    "Contacto coffe station comedor": 0.549,
+    "Área de luces tocador vestidor y cuarto principal": 0.514,
+    "Contactos Lavandería cable 1": 0.476,
+    "Contactos sala": 0.384,
+    "Contacto exterior terraza 1": 0.309,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.3,
+    "Alumbrado Cuarto Omi": 0.266,
+    "Cafetera cocina": 0.238,
+    "Contacto exterior terraza 2": 0.177,
+    "Contactos lavandería cable 2": 0.071,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.02,
+    "Contacto Clóset Omi cable 2": 0.017,
+    "Microondas cocina": 0.008,
+    "Contacto Clóset Omi cable 1": 0.003,
+    "Hornos cocina": 0.002,
+    "Lavavajillas": 0.0
+   },
+   "inversores_emporia": {
+    "Inversor 1": 9.666,
+    "Inversor 2": 9.308
+   }
+  },
+  "2026-12-19": {
+   "fecha": "2026-12-19",
+   "red": 29.158,
+   "exportado": 53.082,
+   "total": 51.688,
+   "saldo": 75.62,
+   "parcial": false,
+   "capturado": "2026-12-21T13:47:26-05:00",
+   "solar": {
+    "v1": 88.4,
+    "v2": 39.5
+   },
+   "circuitos": {
+    "AA Closet Ppal": 17.208,
+    "AA Closet": 13.092,
+    "AA Hab. Omi": 5.19,
+    "AA Sala": 4.826,
+    "no se sabe 2x30": 3.345,
+    "AA Hab. Dany": 2.785,
+    "Secadora": 2.508,
+    "AA Hab. Marita": 2.383,
+    "Hidroneumático": 0.329,
+    "Horno": 0.022,
+    "Congelador": 0.0,
+    "AA Cuarto de servicio": 0.0,
+    "AA Hab. Ppal": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Contacto vestidor principal": 12.358,
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 10.068,
+    "Alumbrado sala": 4.346,
+    "Contactos TV Sala": 3.67,
+    "Contactos (pastilla 8)": 3.213,
+    "Refrigerador 2 cocina": 2.829,
+    "Alumbrado y contactos Cuarto Dani": 2.678,
+    "Baño Marita": 2.178,
+    "Refrigerador 1 Cocina": 2.136,
+    "Contactos (pastilla 10)": 1.71,
+    "Contactos site 2": 1.546,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.446,
+    "Contacto cuarto Omi": 0.829,
+    "Parrilla, Campana, Barra Cocina": 0.662,
+    "Contactos Lavandería cable 1": 0.579,
+    "Área de luces tocador vestidor y cuarto principal": 0.411,
+    "Contactos sala": 0.348,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.251,
+    "Alumbrado Cuarto Omi": 0.19,
+    "Cafetera cocina": 0.165,
+    "Contactos lavandería cable 2": 0.093,
+    "Contacto Clóset Omi cable 2": 0.076,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.045,
+    "Contacto Clóset Omi cable 1": 0.037,
+    "Contacto coffe station comedor": 0.022,
+    "Microondas cocina": 0.018,
+    "Hornos cocina": 0.001,
+    "Lavavajillas": 0.001,
+    "Contacto exterior terraza 1": 0.0,
+    "Contacto exterior terraza 2": 0.0
+   },
+   "inversores_emporia": {
+    "Inversor 1": 20.564,
+    "Inversor 2": 19.847
+   }
+  },
+  "2026-12-20": {
+   "fecha": "2026-12-20",
+   "red": 58.131,
+   "exportado": 56.355,
+   "total": 71.285,
+   "saldo": 69.513,
+   "parcial": false,
+   "capturado": "2026-12-21T13:47:26-05:00",
+   "solar": {
+    "v1": 100.9,
+    "v2": 45.6
+   },
+   "circuitos": {
+    "AA Closet": 25.558,
+    "AA Closet Ppal": 16.124,
+    "AA Sala": 10.724,
+    "AA Hab. Omi": 5.498,
+    "no se sabe 2x30": 3.335,
+    "AA Hab. Dany": 2.67,
+    "Secadora": 2.335,
+    "AA Hab. Ppal": 2.314,
+    "Horno": 1.775,
+    "AA Hab. Marita": 0.533,
+    "Hidroneumático": 0.419,
+    "AA Cuarto de servicio": 0.0,
+    "Congelador": 0.0,
+    "no se sabe": 0.0
+   },
+   "circuitos2": {
+    "Alumbrado Control On/Off (Cocina, Sala, Comedor)": 11.542,
+    "Contacto vestidor principal": 10.376,
+    "Alumbrado sala": 6.358,
+    "Contactos TV Sala": 3.796,
+    "Alumbrado y contactos Cuarto Dani": 2.973,
+    "Refrigerador 2 cocina": 2.882,
+    "Contactos (pastilla 8)": 2.834,
+    "Refrigerador 1 Cocina": 2.672,
+    "Contactos (pastilla 10)": 1.719,
+    "Contactos site 2": 1.699,
+    "Alumbrado y contactos en sala de servicio cuarto Marita": 1.539,
+    "Baño Marita": 1.201,
+    "Contacto cuarto Omi": 0.861,
+    "Parrilla, Campana, Barra Cocina": 0.708,
+    "Cafetera cocina": 0.515,
+    "Contactos sala": 0.465,
+    "Alumbrado Control DALI (Cocina, Sala, Comedor)": 0.234,
+    "Alumbrado Cuarto Omi": 0.185,
+    "Microondas cocina": 0.168,
+    "Contactos lavandería cable 2": 0.106,
+    "Contacto Clóset Omi cable 2": 0.086,
+    "Contacto coffe station comedor": 0.065,
+    "Área de luces tocador vestidor y cuarto principal": 0.051,
+    "Contacto Clóset Omi cable 1": 0.033,
+    "Alumbrado, Ventilador de Recámara Principal, closet, Área de juegos y Salita": 0.029,
+    "Contactos Lavandería cable 1": 0.026,
+    "Hornos cocina": 0.003,
+    "Lavavajillas": 0.003,
+    "Contacto exterior terraza 1": 0.002,
+    "Contacto exterior terraza 2": 0.001
+   },
+   "inversores_emporia": {
+    "Inversor 1": 23.7,
+    "Inversor 2": 22.886
+   }
   }
  },
  "analisis": {
@@ -5004,6 +5330,61 @@
     "Circuitos mayores del día: AA Closet Ppal (17.9), AA Closet (16.6), Alumbrado Control On/Off (13.6), Contacto vestidor principal (10.5) y AA Hab. Omi (8.7).",
     "Últimos 7 días completos (9 al 15 de diciembre): 155 kWh/día de consumo, 111 kWh/día de paneles (71 % del consumo) y 45 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 2,670 kWh."
    ]
+  },
+  "2026-12-16": {
+   "fecha": "2026-12-16",
+   "resumen": "Día nublado: los paneles produjeron 56.5 kWh y cubrieron el 63 % de los 89.2 kWh que consumió la casa. Se tomaron 52.8 kWh de la red y se enviaron 20.1 kWh de excedentes, así que lo comprado a CFE aplicando excedentes fue de 32.7 kWh. El consumo fue 38 % menor que el promedio desde que se miden los dos tableros (144.1 kWh del 16 de octubre al 15 de diciembre).",
+   "puntos": [
+    "Paneles: 39.8 kWh el S. Fotovoltaico 1 y 16.7 kWh el S. Fotovoltaico 2. 36.4 kWh se usaron directo en la casa.",
+    "Medido por circuitos: aires 37.9 kWh, contactos 22.9, alumbrado 20.3, refrigeración 7.0, horno y cocina 3.6 y lavandería, hidroneumático y «no se sabe 2x30» 6.8. Suman 98.6 kWh, 9.4 kWh más que el consumo calculado: como en otros días nublados, «sin medir» sale negativo (ver la nota del 24 de noviembre).",
+    "La producción de 56.5 kWh es la tercera más baja desde que terminaron los trabajos en los paneles (después del 24 y el 12 de noviembre).",
+    "Los aires bajaron a 37.9 kWh: AA Closet Ppal (15.9), AA Closet (10.3), AA Hab. Omi (5.8), AA Hab. Marita (4.6) y AA Hab. Dany (1.3). AA Sala estuvo apagado.",
+    "Circuitos mayores del día: AA Closet Ppal (15.9), Contacto vestidor principal (10.9), AA Closet (10.3), Alumbrado Control On/Off (9.9) y AA Hab. Omi (5.8)."
+   ]
+  },
+  "2026-12-17": {
+   "fecha": "2026-12-17",
+   "resumen": "Día nublado: los paneles produjeron 69.5 kWh y cubrieron el 80 % de los 87.3 kWh que consumió la casa. Se tomaron 42.8 kWh de la red y se enviaron 24.9 kWh de excedentes, así que lo comprado a CFE aplicando excedentes fue de 17.8 kWh. El consumo fue 39 % menor que el promedio desde que se miden los dos tableros (143.2 kWh del 16 de octubre al 16 de diciembre).",
+   "puntos": [
+    "Paneles: 49.0 kWh el S. Fotovoltaico 1 y 20.5 kWh el S. Fotovoltaico 2. 44.6 kWh se usaron directo en la casa.",
+    "Medido por circuitos: aires 45.6 kWh, contactos 24.5, alumbrado 20.2, refrigeración 5.7, horno y cocina 1.5 y lavandería, hidroneumático y «no se sabe 2x30» 7.0. Suman 104.6 kWh, 17.3 kWh más que el consumo calculado: como en otros días nublados, «sin medir» sale negativo (ver la nota del 24 de noviembre).",
+    "Los aires sumaron 45.6 kWh: AA Closet Ppal (17.3), AA Closet (15.9), AA Hab. Omi (5.2), AA Hab. Dany (4.0) y AA Hab. Marita (3.1).",
+    "Circuitos mayores del día: AA Closet Ppal (17.3), AA Closet (15.9), Contacto vestidor principal (11.7), Alumbrado Control On/Off (8.5) y Alumbrado sala (5.6)."
+   ]
+  },
+  "2026-12-18": {
+   "fecha": "2026-12-18",
+   "resumen": "Día nublado: los paneles produjeron 62.4 kWh y cubrieron el 99 % de los 62.8 kWh que consumió la casa. Se tomaron 26.4 kWh de la red y se enviaron 26.0 kWh de excedentes, así que lo comprado a CFE aplicando excedentes fue de 0.4 kWh. El consumo fue 56 % menor que el promedio desde que se miden los dos tableros (142.3 kWh del 16 de octubre al 17 de diciembre).",
+   "puntos": [
+    "Paneles: 43.9 kWh el S. Fotovoltaico 1 y 18.5 kWh el S. Fotovoltaico 2. 36.4 kWh se usaron directo en la casa.",
+    "Medido por circuitos: aires 35.2 kWh, contactos 20.8, alumbrado 19.3, refrigeración 5.0, horno y cocina 1.5 y lavandería, hidroneumático y «no se sabe 2x30» 7.0. Suman 88.8 kWh, 26.0 kWh más que el consumo calculado: como en otros días nublados, «sin medir» sale negativo (ver la nota del 24 de noviembre).",
+    "Los aires bajaron a 35.2 kWh, lo más bajo desde que se miden los dos tableros: AA Closet Ppal (17.5), AA Closet (6.5), AA Hab. Omi (4.9) y AA Hab. Dany (3.9).",
+    "Lo comprado a CFE aplicando excedentes quedó casi en cero (0.4 kWh), porque la casa consumió poco aunque hubo poco sol.",
+    "Circuitos mayores del día: AA Closet Ppal (17.5), Contacto vestidor principal (9.8), Alumbrado Control On/Off (9.3), AA Closet (6.5) y AA Hab. Omi (4.9)."
+   ]
+  },
+  "2026-12-19": {
+   "fecha": "2026-12-19",
+   "resumen": "Los paneles produjeron 127.9 kWh, más de los 104.0 kWh que consumió la casa (123 %). Se tomaron 29.2 kWh de la red y se enviaron 53.1 kWh de excedentes, así que el día cerró con 23.9 kWh a favor con CFE. El consumo fue 26 % menor que el promedio desde que se miden los dos tableros (141.1 kWh del 16 de octubre al 18 de diciembre).",
+   "puntos": [
+    "Paneles: 88.4 kWh el S. Fotovoltaico 1 y 39.5 kWh el S. Fotovoltaico 2. 74.8 kWh se usaron directo en la casa.",
+    "Con los dos tableros, el consumo de la casa se repartió así: aires 45.5 kWh (44 %), contactos 26.0 (25 %), alumbrado 19.4 (19 %), refrigeración 5.0 (5 %), horno y cocina 0.9 (1 %) y lavandería, hidroneumático y «no se sabe 2x30» 6.9 (6 %). Quedan 0.4 kWh (0 %) sin medir.",
+    "Volvió el sol después de cuatro días nublados (15 al 18 de diciembre, de 56 a 70 kWh diarios de paneles).",
+    "Los aires sumaron 45.5 kWh: AA Closet Ppal (17.2), AA Closet (13.1), AA Hab. Omi (5.2), AA Sala, que volvió con 4.8, y AA Hab. Dany (2.8).",
+    "Circuitos mayores del día: AA Closet Ppal (17.2), AA Closet (13.1), Contacto vestidor principal (12.4), Alumbrado Control On/Off (10.1) y AA Hab. Omi (5.2)."
+   ]
+  },
+  "2026-12-20": {
+   "fecha": "2026-12-20",
+   "resumen": "Los paneles produjeron 146.5 kWh y cubrieron el 99 % de los 148.3 kWh que consumió la casa. Se tomaron 58.1 kWh de la red y se enviaron 56.4 kWh de excedentes, así que lo comprado a CFE aplicando excedentes fue de 1.8 kWh. El consumo fue 6 % mayor que el promedio desde que se miden los dos tableros (140.5 kWh del 16 de octubre al 19 de diciembre).",
+   "puntos": [
+    "Paneles: 100.9 kWh el S. Fotovoltaico 1 y 45.6 kWh el S. Fotovoltaico 2. 90.1 kWh se usaron directo en la casa.",
+    "Con los dos tableros, el consumo de la casa se repartió así: aires 63.4 kWh (43 %), contactos 23.1 (16 %), alumbrado 22.9 (15 %), refrigeración 5.6 (4 %), horno y cocina 3.2 (2 %) y lavandería, hidroneumático y «no se sabe 2x30» 6.2 (4 %). Quedan 23.9 kWh (16 %) sin medir.",
+    "Los aires subieron a 63.4 kWh: AA Closet (25.6), AA Closet Ppal (16.1), AA Sala (10.7), AA Hab. Omi (5.5) y AA Hab. Dany (2.7).",
+    "Circuitos mayores del día: AA Closet (25.6), AA Closet Ppal (16.1), Alumbrado Control On/Off (11.5), AA Sala (10.7) y Contacto vestidor principal (10.4).",
+    "Últimos 7 días completos (14 al 20 de diciembre): 113 kWh/día de consumo, 91 kWh/día de paneles (81 % del consumo) y 21 kWh/día comprados a CFE aplicando excedentes; a ese ritmo el bimestre sería de unos 1,270 kWh. Fue una semana de poco sol (cuatro días nublados, del 15 al 18) pero también de poco consumo: del 15 al 20 los aires marcaron entre 35 y 63 kWh diarios.",
+    "Del 1 al 20 de diciembre los paneles produjeron 2,279.7 kWh (114 kWh diarios) y lo comprado a CFE aplicando excedentes suma 517 kWh."
+   ]
   }
  },
  "recibos": {
@@ -5617,10 +5998,10 @@
   },
   "2026-12": {
    "mes": "2026-12",
-   "v1": 1259.6,
-   "v2": 557.3,
-   "total": 1816.9,
-   "hasta": "2026-12-15",
+   "v1": 1581.6,
+   "v2": 698.1,
+   "total": 2279.7,
+   "hasta": "2026-12-20",
    "parcial": true
   }
  },
